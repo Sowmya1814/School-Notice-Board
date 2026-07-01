@@ -79,11 +79,8 @@ Project Structure
 School-Notice-Board/
 │
 ├── reactapp/          # React Frontend
-│
 ├── springapp/         # Spring Boot Backend
-│
-├── database/          # MySQL Scripts (optional)
-│
+├── database/          # MySQL Scripts (Optional)
 └── README.md
 
 REST API Operations
