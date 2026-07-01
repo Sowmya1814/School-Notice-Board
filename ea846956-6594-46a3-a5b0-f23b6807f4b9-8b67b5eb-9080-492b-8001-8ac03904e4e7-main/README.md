@@ -76,12 +76,21 @@ Supports persistent storage for notices and user data.
 Project Structure
 ----------
 
+```
 School-Notice-Board/
 │
-├── reactapp/          # React Frontend
-├── springapp/         # Spring Boot Backend
-├── database/          # MySQL Scripts (Optional)
+├── reactapp/
+│   ├── src/
+│   ├── public/
+│   └── package.json
+│
+├── springapp/
+│   ├── src/
+│   ├── pom.xml
+│   └── target/
+│
 └── README.md
+```
 
 REST API Operations
 ----------
